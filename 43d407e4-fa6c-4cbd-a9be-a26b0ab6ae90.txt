@@ -1,0 +1,6 @@
+submissions/
+*.ipynb
+data.txt
+submissions.db
+__pycache__/
+*.pyc

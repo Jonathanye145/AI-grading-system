@@ -1,0 +1,9 @@
+requests
+nbformat
+nbconvert
+sqlalchemy
+PyQt5
+astunparse
+numpy
+transformers
+torch
