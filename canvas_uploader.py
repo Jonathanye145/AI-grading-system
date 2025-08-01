@@ -5,8 +5,8 @@ import json
 import time
 from src.database.models import Submission, Session
 
-API_URL = "https://umd.instructure.com/api/v1/"
-API_TOKEN = "1133~Gon9XBsDjORS5dglXcGhGWb01NDmPWxookIuayTt6NfFsuNvIiwN2NUmFXW9Zm1T"
+API_URL = ""
+API_TOKEN = ""
 
 HEADERS = {"Authorization": f"Bearer {API_TOKEN}"}
 
